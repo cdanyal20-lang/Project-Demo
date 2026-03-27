@@ -1,0 +1,43 @@
+// object destructing
+const user2 = {
+  name: "Danyal",
+  age: 22,
+  city: "Gujrat"
+};
+
+// Destructuring + rename
+const { name: userName, age, city } = user2;
+
+console.log(userName);
+console.log(age);
+console.log(city);
+
+//array destructing
+
+const numbers = [10, 20, 30, 40];
+
+// Destructuring
+const [a, b, , d] = numbers;
+
+console.log(a);
+console.log(b);
+console.log(d);
+// nested object destructing 
+
+const student1 = {
+  nam: "Ali",
+  marks: {
+    math: 90,
+    science: 85
+  }
+};
+
+// Nested destructuring
+const {
+  nam,
+  marks: { math, science }
+} = student1;
+
+console.log(nam);
+console.log(math);
+console.log(science);
